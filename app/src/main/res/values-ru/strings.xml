@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Арт Пространство</string>
+
+    <string name="btn_previous">Назад</string>
+    <string name="btn_next">Вперёд</string>
+
+    <string name="btn_previous_hint">Перейти к предыдущему произведению</string>
+    <string name="btn_next_hint">Перейти к следующему произведению</string>
+
+    <string name="artwork_title_1">Пятая авеню</string>
+    <string name="artwork_artist_1">Уличная фотография</string>
+    <string name="artwork_year_1">2024</string>
+    <string name="artwork_desc_1">Пустая Пятая авеню с историческими зданиями, церковными шпилями и витриной Prada под пасмурным небом</string>
+
+    <string name="artwork_title_2">Манхэттенский проспект</string>
+    <string name="artwork_artist_2">Уличная фотография</string>
+    <string name="artwork_year_2">2024</string>
+    <string name="artwork_desc_2">Длинный проспект Манхэттена, уходящий вдаль между высотными зданиями в тёплом свете заката</string>
+
+    <string name="artwork_title_3">Эмпайр-стейт-билдинг</string>
+    <string name="artwork_artist_3">Уличная фотография</string>
+    <string name="artwork_year_3">2024</string>
+    <string name="artwork_desc_3">Вид на Эмпайр-стейт-билдинг, возвышающийся над улицами, с жёлтыми такси и туристическим автобусом на переднем плане</string>
+
+    <string name="artwork_title_4">Бродвей и Флэтайрон</string>
+    <string name="artwork_artist_4">Уличная фотография</string>
+    <string name="artwork_year_4">2024</string>
+    <string name="artwork_desc_4">Здание Флэтайрон и указатель Бродвея с пешеходами и жёлтым такси в зимний день</string>
+
+    <string name="artwork_title_5">Таймс-сквер ночью</string>
+    <string name="artwork_artist_5">Уличная фотография</string>
+    <string name="artwork_year_5">2024</string>
+    <string name="artwork_desc_5">Яркие неоновые огни и рекламные щиты Таймс-сквер, освещённые ночью, с людьми на улицах</string>
+</resources>
