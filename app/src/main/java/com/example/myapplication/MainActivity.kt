@@ -1,4 +1,4 @@
-package com.example.myapplication
+xpackage com.example.myapplication
 
 import android.content.res.Configuration
 import android.os.Bundle
